@@ -17,5 +17,11 @@ Code: https://github.com/uzowilliams/williams-portfolio
 - Site refused to connect: the container had been built
   but never started. I checked with `docker ps -a` and ran it.
 
+## Project 4: Automatic deployment (CI/CD)
+Built a GitHub Actions workflow that connects to my AWS server
+over SSH, rebuilds the Docker image and restarts the container
+on every push to main. SSH key and server IP are stored as
+GitHub secrets.
+
 ## Next
-Automatic deployment with GitHub Actions.
+Terraform.
